@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Платформа Нерухомості | Пайові інвестиції та Іпотека</title>
+    <!-- Подключение Tailwind CSS для быстрой стилизации -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Навигация -->
+    <nav class="bg-white border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="text-2xl font-black tracking-tight text-blue-600">PROPRIO</span>
+                <span class="text-xs bg-blue-50 text-blue-600 px-2 py-0.5 rounded font-semibold">Платформа</span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 font-medium text-sm text-gray-600">
+                <a href="#invest" class="hover:text-blue-600 transition">Пайові інвестиції</a>
+                <a href="#mortgage" class="hover:text-blue-600 transition">Іпотека (єОселя)</a>
+                <a href="#agents" class="hover:text-blue-600 transition">Для агентів</a>
+            </div>
+            <button class="bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium px-4 py-2 rounded-lg transition">
+                Увійти
+            </button>
+        </div>
+    </nav>
+
+    <!-- Главный экран (Hero) -->
+    <header class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 text-center md:text-left grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <h1 class="text-4xl md:text-6xl font-black tracking-tight text-gray-900 leading-tight">
+                Твоя єдина платформа для інвестицій в <span class="text-blue-600">нерухомість</span>.
+            </h1>
+            <p class="mt-6 text-lg text-gray-600 leading-relaxed">
+                Керуй нерухомістю на власних умовах: від традиційної купівлі до пайових інвестицій та токенізації. Інвестуй в українські об'єкти від 5 000 грн.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                <a href="#invest" class="bg-blue-600 hover:bg-blue-700 text-white font-medium px-6 py-3 rounded-xl text-center transition shadow-lg shadow-blue-100">
+                    Почати інвестувати
+                </a>
+                <a href="#mortgage" class="bg-white hover:bg-gray-50 border border-gray-200 text-gray-700 font-medium px-6 py-3 rounded-xl text-center transition">
+                    Розрахувати іпотеку
+                </a>
+            </div>
+        </div>
+        <div class="bg-gradient-to-tr from-blue-600 to-indigo-700 rounded-3xl p-8 text-white shadow-2xl relative overflow-hidden min-h-[350px] flex flex-col justify-between">
+            <div class="absolute -right-10 -top-10 w-40 h-40 bg-white/10 rounded-full blur-2xl"></div>
+            <div>
+                <span class="bg-white/20 text-xs px-3 py-1 rounded-full font-mono uppercase tracking-wider">Доступна нерухомість</span>
+                <h3 class="text-2xl font-bold mt-4">ЖК "Львівський Квартал"</h3>
+                <p class="text-sm text-white/80 mt-1">Львів, вул. Зелена</p>
+            </div>
+            <div class="bg-white/10 backdrop-blur-md rounded-2xl p-4 grid grid-cols-2 gap-4 mt-12">
+                <div>
+                    <p class="text-xs text-white/60">Вхід від</p>
+                    <p class="text-xl font-bold">5 000 ₴</p>
+                </div>
+                <div>
+                    <p class="text-xs text-white/60">Прогнозована доходність</p>
+                    <p class="text-xl font-bold text-green-300">до 12% річних</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Раздел: Направления (Экосистема) -->
+    <section id="invest" class="bg-white py-20 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="text-3xl font-extrabold text-gray-900 tracking-tight sm:text-4xl">Усе про нерухомість на одній платформі</h2>
+                <p class="mt-4 text-gray-500">Ми спрощуємо шлях до власного житла та капіталу, прибираючи високі фінансові бар'єри.</p>
+            </div>
+
+            <div class="mt-16 grid md:grid-cols-3 gap-8">
+                <!-- Карта 1: Паи -->
+                <div class="border border-gray-100 rounded-2xl p-8 hover:shadow-xl transition flex flex-col justify-between bg-gray-50/50">
+                    <div>
+                        <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center font-bold text-lg mb-6">01</div>
+                        <h3 class="text-xl font-bold text-gray-900">Пайові інвестиції</h3>
+                        <p class="mt-3 text-gray-500 text-sm leading-relaxed">Купуйте частки у готових комерційних об'єктах та отримуйте щомісячний пасивний дохід від оренди без операційного клопоту.</p>
+                    </div>
+                    <a href="#" class="mt-8 text-blue-600 font-medium text-sm flex items-center gap-1 hover:gap-2 transition">Дізнатись більше &rarr;</a>
+                </div>
+
+                <!-- Карта 2: Токенизация -->
+                <div class="border border-gray-100 rounded-2xl p-8 hover:shadow-xl transition flex flex-col justify-between bg-gray-50/50">
+                    <div>
+                        <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center font-bold text-lg mb-6">02</div>
+                        <h3 class="text-xl font-bold text-gray-900">Токенізовані активи</h3>
+                        <p class="mt-3 text-gray-500 text-sm leading-relaxed">Цифрові частки нерухомості на базі блокчейну. Продавайте або докуповуйте квадратні метри в декілька кліків з миттєвою фіксацією прав.</p>
+                    </div>
+                    <a href="#" class="mt-8 text-indigo-600 font-medium text-sm flex items-center gap-1 hover:gap-2 transition">Дізнатись більше &rarr;</a>
+                </div>
+
+                <!-- Карта 3: Кредитование -->
+                <div class="border border-gray-100 rounded-2xl p-8 hover:shadow-xl transition flex flex-col justify-between bg-gray-50/50">
+                    <div>
+                        <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold text-lg mb-6">03</div>
+                        <h3 class="text-xl font-bold text-gray-900">Іпотека та єОселя</h3>
+                        <p class="mt-3 text-gray-500 text-sm leading-relaxed">Повна інтеграція з державними та комерційними програмами кредитування. Оптимальний підбір ставок та швидкий андеррайтинг.</p>
+                    </div>
+                    <a href="#" class="mt-8 text-emerald-600 font-medium text-sm flex items-center gap-1 hover:gap-2 transition">Дізнатись більше &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал (Footer) -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-2">
+                <span class="text-xl font-black tracking-tight text-white">PROPRIO</span>
+                <span class="text-[10px] bg-gray-800 text-gray-400 px-2 py-0.5 rounded font-mono">© 2026</span>
+            </div>
+            <p class="text-xs text-center md:text-right max-w-md text-gray-500">
+                Матеріали сайту мають виключно ознайомчий характер. Інвестиції у нерухомість пов'язані з ризиками.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
